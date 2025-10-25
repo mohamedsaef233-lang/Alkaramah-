@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduWave مستخرج البيانات - تطبيق ويب</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- الهيدر -->
+        <header class="header">
+            <h1><i class="fas fa-graduation-cap"></i> مستخرج بيانات EduWave</h1>
+            <p>تطبيق ويب لاستخراج جميع البيانات من النظام المدرسي</p>
+        </header>
+
+        <!-- البطاقة الرئيسية -->
+        <div class="card">
+            <div class="card-header">
+                <h2><i class="fas fa-download"></i> استخراج البيانات</h2>
+                <p>أدخل بيانات الدخول لاستخراج جميع البيانات</p>
+            </div>
+
+            <div class="card-body">
+                <form id="extractForm">
+                    <div class="form-group">
+                        <label for="username"><i class="fas fa-user"></i> اسم المستخدم:</label>
+                        <input type="text" id="username" name="username" required placeholder="أدخل اسم المستخدم">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password"><i class="fas fa-lock"></i> كلمة المرور:</label>
+                        <input type="password" id="password" name="password" required placeholder="أدخل كلمة المرور">
+                    </div>
+
+                    <button type="submit" id="extractBtn" class="btn btn-primary">
+                        <i class="fas fa-play"></i> بدء الاستخراج
+                    </button>
+                </form>
+
+                <!-- شريط التقدم -->
+                <div id="progressSection" class="progress-section" style="display: none;">
+                    <div class="progress">
+                        <div id="progressBar" class="progress-bar"></div>
+                    </div>
+                    <div id="progressText" class="progress-text"></div>
+                </div>
+
+                <!-- النتيجة -->
+                <div id="resultSection" class="result-section" style="display: none;">
+                    <div class="result-card success">
+                        <h3><i class="fas fa-check-circle"></i> تم الاستخراج بنجاح!</h3>
+                        <div id="resultDetails"></div>
+                        <button id="downloadBtn" class="btn btn-success">
+                            <i class="fas fa-file-excel"></i> تحميل ملف Excel
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- الميزات -->
+        <div class="features">
+            <div class="feature">
+                <i class="fas fa-users"></i>
+                <h3>جميع الطلاب</h3>
+                <p>استخراج 600+ طالب</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <h3>جميع المعلمين</h3>
+                <p>بيانات المعلمين كاملة</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-file-excel"></i>
+                <h3>Excel منظم</h3>
+                <p>حفظ في ملف مرتب</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
